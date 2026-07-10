@@ -22,7 +22,7 @@ export default function Navbar() {
     { href: "/team", label: "Our Team" },
     { href: "/blog", label: "Health Insights" },
     { href: "/contact", label: "Contact" },
-    { href: "/staff", label: "Staff" },
+    { href: "/staff", label: "Staff Login" },
   ];
 
   return (
@@ -62,9 +62,9 @@ export default function Navbar() {
             ))}
           </div>
 
-          {/* Book Button */}
+          {/* Book Button – changed href to /contact */}
           <Link
-            href="/appointment"
+            href="/contact"
             className={`hidden md:inline-block px-8 py-3.5 rounded-2xl text-sm font-semibold transition shadow-lg ${
               scrolled
                 ? "bg-[#0A66C2] text-white hover:bg-[#0854a0] shadow-[#0A66C2]/30 hover:shadow-[#0A66C2]/50"
@@ -106,7 +106,7 @@ export default function Navbar() {
               </Link>
             ))}
             <Link
-              href="/appointment"
+              href="/contact"
               onClick={() => setIsOpen(false)}
               className="mt-2 bg-[#0A66C2] text-white text-center py-4 rounded-xl font-semibold"
             >
